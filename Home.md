@@ -1,2 +1,7 @@
-<h1> I miei risultati </h1>
-<p>grazie a questo progetto sono riuscito a migliorare la mia abilità nell' utilizzo di github che all' inizio vacillava inoltre il fatto di confrontarsi con altri miei compagni riguardo a questo progetto ha ampliato le mie visioni ovvero mi sono reso conto che il lavoro di gruppo semplifica la fase di preparazione e non solo inoltre il progetto mi è servito per introdurmi ai concetti base dei thread ovviamente tenendo conto che "la strada è ancora lunga" </p>
+<h1> Concetti base dei threads e monitor </h1>
+<p>Cos’ ’è un Thread  </p><br> <p> Un thread  è una sequenza di istruzioni di un programma in corso di esecuzione.  Praticamente  il  flusso esecutivo di un un processo  viene  scomposto  in più più flussi  concorrenti .</p> <br> <p>I Threads  di  uno stesso processo condividono l'area  dati e   codice .</p> <br> <p> È, pertanto  , necessaria  una sincronizzazione nell'accesso ai dati  globali. il vantaggio e il cambio di contesto tra threads è più veloce che tra i processi </p>
+<h1> monitor </h1>
+<p>     I MONITORs sono OGGETTI che mettono a disposizione  loro variabili ad altri OGGETTI  all'interno di THREADs.
+L'accesso alle variabili condivise dal MONITOR, i vari OGGETTI nei THREADs, dovranno usare solo ESCLUSVAMENTE i METODI messi a disposizione dal monitor. </p> <br>
+I metodi del MONITOR che danno accesso alle variabili condivise saranno dette CRITICHE e saranno contraddistinte dalla parola-chiave SYNCHRONIZED.
+La parola SYNCRONIZED chiude l'accesso alla variabile condivisa agli altri THREADs che vogliono usare la stessa risorsa MENTRE IN USO da un THREAD.  
